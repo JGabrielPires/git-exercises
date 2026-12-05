@@ -2,3 +2,6 @@
 nueva funcionalidad agregada, vamos al rebase.
 
 los rebase son una locura :/
+
+
+nueva pull request para que la aceptes 
